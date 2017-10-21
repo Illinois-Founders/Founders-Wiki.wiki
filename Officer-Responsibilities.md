@@ -18,6 +18,7 @@
 * Actively make sure officers are on-task and assist when needed
 * Act as a liaison between Founders and the departments we work with
 * Run Bi-Weekly officer meetings
+* Keep updated on office space calendar
 
 ## Internal Vice-President Responsibilities
 * Take notes at officer meetings and relay action items
