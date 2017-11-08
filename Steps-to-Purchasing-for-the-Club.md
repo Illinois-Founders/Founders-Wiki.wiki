@@ -8,5 +8,5 @@
 
 ## After the event:
 - Submit physical receipts/invoices/etc to the Treasurer
-- Include your name, address (street, city, state, zip), UIN
+- Include your name, address (street, city, state, zip), UIN, Phone Number
 - Note it takes 6-8 weeks for reimbursements
