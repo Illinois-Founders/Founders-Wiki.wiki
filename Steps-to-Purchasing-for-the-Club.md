@@ -7,6 +7,5 @@
 - Obtain itemized receipt from purchase
 
 ## After the event:
-- Submit physical receipts/invoices/etc to the Treasurer
-- Include your name, address (street, city, state, zip), UIN, Phone Number
+- Fill out this form https://goo.gl/forms/CpiU5kQHuaUzNnvW2
 - Note it takes 6-8 weeks for reimbursements
